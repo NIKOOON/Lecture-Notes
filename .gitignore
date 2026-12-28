@@ -1,0 +1,14 @@
+# Збірка PyInstaller
+build/
+dist/
+
+# Особисті файли та секрети
+Конспекти/
+.env
+*.key
+
+# Кеш Python та оточення
+__pycache__/
+*.py[cod]
+.venv/
+venv/
